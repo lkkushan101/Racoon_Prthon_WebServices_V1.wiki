@@ -1,0 +1,11 @@
+This is the first version of Raccoon Python based Web Services (API) Test Automation framework using marvelous combinations of technologies......
+1. Reusable request methods
+2. Excel data and configurable framework
+3. Thin framework which helps everyone in to implement and learn...
+Lets use this free and open source framewok....
+
+Pre-requites
+
+* Install Python 3.7.1 (Latest)
+* Intall Request (pip install requests) 
+* Install Openpyxl (pip install openpyxl)
