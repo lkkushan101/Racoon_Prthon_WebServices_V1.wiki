@@ -3,6 +3,8 @@ This is the first version of Raccoon Python based Web Services (API) Test Automa
 2. Excel data and configurable framework
 3. Thin framework which helps everyone in to implement and learn...
 Lets use this free and open source framewok....
+4. BDD and NON BDD supported 
+5. Basic auithentication, Auth1 and Auth2 support 
 
 Pre-requites
 
