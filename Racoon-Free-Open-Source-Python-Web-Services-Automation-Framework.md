@@ -9,3 +9,6 @@ Pre-requites
 * Install Python 3.7.1 (Latest)
 * Intall Request (pip install requests) 
 * Install Openpyxl (pip install openpyxl)
+* Install pytest (pip install pytest)
+* Install requests_oauthlib (pip install requests-oauthlib)
+* Install behave (pip install behave)
